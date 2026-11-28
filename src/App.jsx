@@ -95,7 +95,7 @@ function App() {
         <section className="screen start-screen" aria-labelledby="start-title">
           <div className="sun" aria-hidden="true" />
           <div className="title-badge">10 年後のあなたのまちを描く</div>
-          <h1 id="start-title">10年後の自治体</h1>
+          <h1 id="start-title">10 年後のあなたのまち</h1>
           <p className="lead">あなたのまちの 10 年後を AI と一緒に考えてみよう</p>
           <button type="button" className="primary-button" onClick={goNext}>
             はじめる
@@ -174,7 +174,7 @@ function App() {
           >
             AIと未来を描く
           </button>
-          {isGenerating && <p className="status-message" role="status">2036年の福島を描いています...</p>}
+          {isGenerating && <p className="status-message" role="status">10年後を描いています...</p>}
           {errorMessage && <p className="status-message error-message" role="alert">{errorMessage}</p>}
           <button type="button" className="secondary-button" onClick={goBack}>戻る</button>
         </section>
@@ -183,12 +183,12 @@ function App() {
       {step === 4 && (
         <section className="screen result-screen" aria-labelledby="result-title">
           <p className="screen-label">STEP 4</p>
-          <h2 id="result-title">あなたが描く 10年後の自治体</h2>
+          <h2 id="result-title">あなたが描く 10 年後のあなたのまち</h2>
 
           <article className="result-card title-card">
             <p className="card-label">未来のタイトル</p>
             <h3>{result.title}</h3>
-            <p>{`${selectedTheme || '地域の未来'}を中心に、${selectedRole || '福島に暮らす人'}の視点から描く2036年。`}</p>
+            <p>{`${selectedTheme || '地域の未来'}を中心に、${selectedRole || 'まちに暮らす人'}の視点から描く2036年。`}</p>
           </article>
 
           <article className="result-card blue-card">

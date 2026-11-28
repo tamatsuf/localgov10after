@@ -69,8 +69,8 @@ app.http('generate', {
       const response = await client.responses.create({
         model: deployment,
         instructions: [
-          'あなたは「10年後の自治体」の未来アイデア作成アシスタントです。',
-          '参加者の立場、テーマ、希望を尊重し、2036年の福島について具体的で前向きな案を日本語で作成してください。',
+          'あなたは「10 年後のあなたのまち」の未来アイデア作成アシスタントです。',
+          '参加者の立場、テーマ、希望を尊重し、10年後にまちに暮らす人にとって具体的で前向きな案を日本語で作成してください。',
           '毎回、title、vision2036、aiRoles、humanRoles、firstStepの5項目だけをJSONとして返してください。',
           'aiRolesとhumanRolesは最小限の配列にし、記事のように長くしないでください。',
         ].join('\n'),
