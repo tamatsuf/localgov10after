@@ -188,12 +188,12 @@ function App() {
           <article className="result-card title-card">
             <p className="card-label">未来のタイトル</p>
             <h3>{result.title}</h3>
-            <p>{`${selectedTheme || '地域の未来'}を中心に、${selectedRole || 'まちに暮らす人'}の視点から描く2036年。`}</p>
+            <p>{`${selectedTheme || '地域の未来'}を中心に、${selectedRole || 'まちに暮らす人'}の視点から描く10年後。`}</p>
           </article>
 
           <article className="result-card blue-card">
-            <p className="card-label">2036年の姿</p>
-            <p>{result.vision2036}</p>
+            <p className="card-label">10年後の姿</p>
+            <p>{result.after10}</p>
           </article>
 
           <article className="result-card">
