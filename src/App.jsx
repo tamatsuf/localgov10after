@@ -94,9 +94,9 @@ function App() {
       {step === 0 && (
         <section className="screen start-screen" aria-labelledby="start-title">
           <div className="sun" aria-hidden="true" />
-          <div className="title-badge">2036年の福島を描く</div>
+          <div className="title-badge">10 年後のあなたのまちを描く</div>
           <h1 id="start-title">10年後の自治体</h1>
-          <p className="lead">AIと一緒に、10年後の福島を描いてみよう</p>
+          <p className="lead">あなたのまちの 10 年後を AI と一緒に考えてみよう</p>
           <button type="button" className="primary-button" onClick={goNext}>
             はじめる
             <span aria-hidden="true">→</span>
@@ -155,7 +155,7 @@ function App() {
       {step === 3 && (
         <section className="screen" aria-labelledby="input-title">
           <p className="screen-label">STEP 3</p>
-          <h2 id="input-title">2036年までに、福島で変えたいことを教えてください</h2>
+          <h2 id="input-title">10 年後、どんなまちになっていてほしいですか？</h2>
           <label className="input-label" htmlFor="future-idea">
             どんな未来を実現したいですか？
           </label>
